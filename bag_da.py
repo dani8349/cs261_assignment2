@@ -1,9 +1,9 @@
-# Name:
-# OSU Email:
+# Name: Danielle Wilson
+# OSU Email: wilsond5@oregonstate.edu
 # Course: CS261 - Data Structures
-# Assignment:
-# Due Date:
-# Description:
+# Assignment: 2
+# Due Date: 1/30/2026
+# Description: Implementation of a BAG ADT using a Dynamic Array as the underlying data
 
 
 from dynamic_array import *

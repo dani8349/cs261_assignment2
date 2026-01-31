@@ -3,7 +3,7 @@
 # Course: CS261 - Data Structures
 # Assignment: 2
 # Due Date: 1/30/2026
-# Description:
+# Description: Implementation of Dynamic Array classes using a Static Array's data
 
 
 from static_array import StaticArray
