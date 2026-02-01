@@ -198,8 +198,12 @@ class DynamicArray:
         """
         Returns a new DA containing the requested slice.
         """
+        if start_index < 0 or start_index >= self._size:
+            raise DynamicArrayException
+
         if size < 0:
             raise DynamicArrayException
+
         if start_index + size > self._size:
             raise DynamicArrayException
 
