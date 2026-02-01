@@ -198,16 +198,16 @@ class DynamicArray:
         """
         Returns a new DA containing the requested slice.
         """
-        if start_index < 0 or start_index >= self._size or size < 0 or (start_index + size) > self._size:
+        if size < 0:
+            raise DynamicArrayException
+        if start_index + size > self._size:
             raise DynamicArrayException
 
         new_da = DynamicArray()
-        #Ensure slice has enough capacity initially to avoid multiple resizes
-        if size > new_da.get_capacity():
-            new_da.resize(size)
-
         for i in range(size):
-            new_da.append(self.get_at_index(start_index + i))
+            value = self._data[start_index + i]
+            new_da.append(value)
+
         return new_da
 
     def merge(self, second_da: "DynamicArray") -> None:
